@@ -6,7 +6,7 @@
 // import { CorsWorker as Worker } from './corsWorker';
 // const worker = new Worker(new URL('./worker.js', import.meta.url));
 
-export class CorsWorker extends window.Worker {
+export class CorsWorker extends Worker {
   constructor(url: URL, options?: WorkerOptions) {
     const scriptUrl = url.toString();
     const scriptsBasePathUrl = new URL('.', url).toString();
